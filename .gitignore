@@ -1,0 +1,31 @@
+
+# Rust build output
+/target/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# IDE and editor files
+.idea/
+*.swp
+*.swo
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Coverage and profiling output
+/cov/
+/coverage/
+*.profraw
+*.profdata
+
+# Temporary files
+*.tmp
+*.bak
